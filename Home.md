@@ -5,6 +5,7 @@
 ## 認証機能
 
 1. ### ユーザ登録
+<img src="wiki/assets/img/signup/signUpPage1.png" width="320px">
 
 ![signUpPage1](wiki/assets/img/signup/signUpPage1.png)
 ![signUpPage2](wiki/assets/img/signup/signUpPage2.png)
