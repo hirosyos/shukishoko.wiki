@@ -12,15 +12,15 @@
 
 1. ### ログイン
 
-![loginPage0](wiki/assets/img/signin/loginPage0_AppBar.png)
-![loginPage1](wiki/assets/img/signin/loginPage1.png)
-![loginPage2](wiki/assets/img/signin/loginPage2.png)
-![loginPage3](wiki/assets/img/signin/loginPage3.png)
-![loginPage4](wiki/assets/img/signin/loginPage4.png)
+![loginPage0](wiki/assets/img/login/loginPage0_AppBar.png)
+![loginPage1](wiki/assets/img/login/loginPage1.png)
+![loginPage2](wiki/assets/img/login/loginPage2.png)
+![loginPage3](wiki/assets/img/login/loginPage3.png)
+![loginPage4](wiki/assets/img/login/loginPage4.png)
 
-![m_loginPage1](wiki/assets/img/signin/m_login1.png)
-![m_loginPage2](wiki/assets/img/signin/m_login2.png)
-![m_loginPage3](wiki/assets/img/signin/m_login3_error.png)
+![m_loginPage1](wiki/assets/img/login/m_login1.png)
+![m_loginPage2](wiki/assets/img/login/m_login2.png)
+![m_loginPage3](wiki/assets/img/login/m_login3_error.png)
 
 1. ### ログアウト
 
