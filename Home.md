@@ -6,6 +6,7 @@
 
 1. ### ユーザ登録
 
+![signUpPage1](wiki/assets/img/signup/signUpPage1.png)
 
 1. ### ログイン
 
